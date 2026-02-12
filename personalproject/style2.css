@@ -1,0 +1,185 @@
+body{
+    margin: 0px;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgb(9, 35, 53);
+    color: black;
+}
+
+#header-container{
+    width: 90%;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_link:hover{
+    background: rgb(106, 145, 158);
+    color:rgb(154, 186, 199);
+    border-radius: 20px;
+}
+
+
+#brand_name{
+    font-size: 25px;
+    font-weight: bold;
+    color:rgb(154, 186, 199);
+}
+
+.brand{
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.nav_link{
+    color: rgb(154, 186, 199);
+    text-decoration: none;
+    padding: 20px;
+
+}
+
+#hero_img{
+    margin: 10 20px;
+}
+
+.hero{
+    text-align: center;
+    padding: 70px 0;
+    background: linear-gradient 580deg, white, lightblue;
+}
+
+#hero_title{
+    text-decoration: underline;
+    font-size: 80px;
+    margin: 15px;
+   font-family: ui-serif;
+    color: rgb(14, 62, 82);
+}
+
+#hero_p{
+    font-size: 25px;
+    color:rgb(9, 55, 73);
+    font-family: initial;
+    margin: 80px;
+    left: 700px;
+}
+
+h2{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h3{
+ color: rgb(154, 186, 199);
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+p{
+  color: rgb(154, 186, 199);   
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.image {
+ position: relative; 
+}
+
+h1 {
+     color:rgb(9, 35, 53);
+   position: absolute;
+   top: 250px;
+   left:20px;
+   width: 90%;
+   margin: 0 auto;
+   width: 600px;
+   height: 20px;
+}
+
+h3 {
+   position: absolute;
+   top: 345px;
+   left: 20px;
+   width: 100%;
+   margin: 5px;
+   width: 750px;
+   height: 50px;
+}
+
+h4{
+    color:rgb(9, 35, 53);
+   position: absolute;
+   top: 450px;
+   left: 180px;
+   width: 100%;
+   margin: 5px;
+   width: 750px;
+   height: 50px;
+}
+
+
+table{
+
+     border-collapse: separate;
+  border-spacing: 15px;
+ border: 1px solid;
+    color:rgb(9, 35, 53);
+   position: absolute;
+   top: 450px;
+   left:40px;
+   width: 100%;
+   margin: 0 auto;
+   width: 600px;
+   height: 500px;
+}
+
+table, th, td {
+  border: 1px solid;
+}
+
+th, td{
+    color:rgb(9, 35, 53);
+   margin: 0 auto;
+   border: 20px;
+   width: 80px;
+   height: 20px;
+   font-size: 20px;
+   justify-content: space-between;
+  
+}
+
+#hero_h4{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    color:rgb(9, 55, 73);
+    font-family: initial;
+    margin: 80px;
+    left: 700px;
+    top: 700px;
+}
+
+
+/* zoom in */
+#engineers img{
+    transform: scale(1);
+    transition: 2s ease-in-out;
+    filter: grayscale(100%); 
+}
+
+#engineers:hover img{
+    filter: grayscale(0);
+    transform: scale(1.5);
+}
+
+#transition{
+    top: 200px;
+    left: 00px;
+    top: 400px;
+}
+
+h2{
+    color: white;
+}
+
+
+
+
+
