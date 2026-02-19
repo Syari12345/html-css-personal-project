@@ -96,7 +96,7 @@ h1 {
 
 h3 {
    position: absolute;
-   top: 345px;
+   top: 365px;
    left: 20px;
    width: 100%;
    margin: 5px;
@@ -107,7 +107,7 @@ h3 {
 h4{
     color:rgb(9, 35, 53);
    position: absolute;
-   top: 450px;
+   top: 50px;
    left: 180px;
    width: 100%;
    margin: 5px;
@@ -153,7 +153,7 @@ th, td{
     font-family: initial;
     margin: 80px;
     left: 700px;
-    top: 700px;
+    top: 850px;
 }
 
 
@@ -163,6 +163,13 @@ th, td{
     transition: 2s ease-in-out;
     filter: grayscale(100%); 
 }
+
+#engineers{
+    display: flex;
+    justify-content: center;
+}
+
+
 
 #engineers:hover img{
     filter: grayscale(0);
@@ -179,7 +186,16 @@ h2{
     color: white;
 }
 
+@media(min-width: 600px){
+    body{
+       margin: 0px;
+    }
 
+}
 
-
-
+footer {
+    text-align: left;
+    padding: 10px;
+    background-color: rgb(154, 186, 199);
+    color: rgb(9, 35, 53);
+}

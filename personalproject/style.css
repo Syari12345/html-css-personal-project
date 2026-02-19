@@ -15,8 +15,6 @@ body{
 }
 
 
-
-
 #brand_name{
     font-size: 25px;
     font-weight: bold;
@@ -128,3 +126,30 @@ h4{
    height: 50px;
 }
 
+@media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .stat_label {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+
+}
+
+@media(min-width: 600px){
+    body{
+       margin: 0px;
+    }
+
+}
+
+@media (min-width: 600px) {
+  .header {grid-area: 2 / span 4;}
+  .section {grid-area: 2 / span 1;}
+  .div {grid-area: 2 / span 4;}
+  .hero {grid-area: 1 / span 6;}
+}
+
+footer {
+  text-align: left;
+  padding: 10px;
+  background-color: rgb(154, 186, 199);
+   color:  rgb(9, 35, 53)
+}

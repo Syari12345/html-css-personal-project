@@ -63,7 +63,7 @@ body{
 .product-card{
     border: 2px solid rgb(154, 186, 199);
     background: #111c33;
-    padding: 30px;
+    padding: 20px;
     border-radius: 20px;
     text-align: center;
 
@@ -89,3 +89,23 @@ p{
   color: rgb(154, 186, 199);   
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
+
+
+@media(min-width: 600px){
+    body{
+       margin: 0px;
+    }
+
+}
+
+@media screen and (max-width: 700px){
+    #product-grid{
+    flex-direction: column;
+    }
+
+    #product-grid img{
+    width: 300px;
+    height: 300px;
+}
+}
+
